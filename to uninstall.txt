@@ -10,4 +10,5 @@ openvpn-connect
 virtualbox-guest-additions-guest.install
 flutter
 sql-server-2019
-
+dotnet-6.0-sdk
+dotnet-9.0-sdk
