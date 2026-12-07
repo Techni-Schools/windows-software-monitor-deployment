@@ -8,3 +8,5 @@ epicgameslauncher
 keepass
 openvpn-connect
 virtualbox-guest-additions-guest.install
+dotnet-6.0-sdk
+dotnet-9.0-sdk
