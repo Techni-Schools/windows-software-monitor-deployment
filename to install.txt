@@ -17,7 +17,6 @@ visualstudio2022community
 intellijidea-ultimate
 git
 github-desktop
-dotnet-6.0-sdk
 nodejs
 pycharm
 php
